@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="150" viewBox="0 0 440 150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<style>
+.t{fill:#1b1b1b} .m{fill:#77706a} .a{fill:#d0161f}
+.sq{opacity:0;animation:pop .45s cubic-bezier(.2,.8,.2,1.4) forwards;transform-box:fill-box;transform-origin:center}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{to{opacity:1}}
+
+</style>
+<rect width="440" height="150" rx="10" fill="#f8f2ea"/>
+<rect x="1" y="1" width="438" height="148" rx="8" fill="#f3ebe1" stroke="#e2cfc0"/>
+<g class="fade" style="animation-delay:0.40s">
+<rect x="20" y="22" width="12" height="14" rx="2" fill="none" stroke="#77706a" stroke-width="1.5"/>
+<text x="42" y="34" class="a" font-size="15" font-weight="700">zerdrakor</text>
+<text x="420" y="34" class="m" font-size="11" text-anchor="end">Public  ★ 0</text>
+<text x="20" y="66" class="t" font-size="12.5">streaming drama korea</text>
+<circle cx="25" cy="123" r="5" fill="#d0161f"/>
+<text x="34" y="127" class="m" font-size="11">Python</text>
+</g>
+<rect class="sq" x="364.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:0.70s" fill-opacity="1.0"/>
+<rect class="sq" x="371.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:0.76s" fill-opacity="0.9"/>
+<rect class="sq" x="378.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:0.82s" fill-opacity="0.8"/>
+<rect class="sq" x="385.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:0.88s" fill-opacity="0.7"/>
+<rect class="sq" x="392.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:0.94s" fill-opacity="0.6"/>
+<rect class="sq" x="399.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:1.00s" fill-opacity="0.5"/>
+<rect class="sq" x="406.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:1.06s" fill-opacity="0.4"/>
+<rect class="sq" x="413.0" y="46.0" width="5" height="5" fill="#d0161f" style="animation-delay:1.12s" fill-opacity="0.3"/>
+</svg>

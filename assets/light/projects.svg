@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="50" viewBox="0 0 900 50" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<style>
+.t{fill:#1b1b1b} .m{fill:#77706a} .a{fill:#d0161f}
+.sq{opacity:0;animation:pop .45s cubic-bezier(.2,.8,.2,1.4) forwards;transform-box:fill-box;transform-origin:center}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{to{opacity:1}}
+
+</style>
+<rect width="900" height="50" rx="10" fill="#f8f2ea"/>
+<g class="fade" style="animation-delay:0.00s"><rect x="24" y="21" width="11" height="11" fill="#d0161f"/><text x="44" y="32" class="t" font-size="16" font-weight="700">projects</text><text x="131" y="32" class="m" font-size="12">gh repo list --pinned</text></g>
+</svg>
