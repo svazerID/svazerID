@@ -1,0 +1,26 @@
+{
+  "login": "svazerID",
+  "display_name": "SVAZER",
+  "tagline": "Full stack developer who builds streaming sites, bots & web tools",
+  "location": "",
+  "stack": [
+    { "label": "JavaScript", "icon": "javascript" },
+    { "label": "TypeScript", "icon": "typescript" },
+    { "label": "Python", "icon": "python" },
+    { "label": "HTML", "icon": "html5" },
+    { "label": "CSS", "icon": "css3" },
+    { "label": "Astro", "icon": "astro" },
+    { "label": "Node.js", "icon": "nodedotjs" },
+    { "label": "Git", "icon": "git" }
+  ],
+  "projects": [
+    { "repo": "nekoflix" },
+    { "repo": "ZerDonghua" },
+    { "repo": "zerdrakor" },
+    { "repo": "Reze-MD", "description": "WhatsApp bot written in JavaScript." }
+  ],
+  "about": [],
+  "socials": [
+    { "label": "GitHub", "url": "https://github.com/svazerID" }
+  ]
+}

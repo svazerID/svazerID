@@ -1,0 +1,50 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: '30 17 * * *'  # setiap hari 00:30 WIB
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [profile.json, scripts/generate.py]
+  pull_request:
+    paths: [profile.json, scripts/generate.py, .github/workflows/update-profile.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Generate cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: uv run --with pillow python scripts/generate.py
+
+      # Pull requests only verify that generation works; they never push.
+      - name: Commit and push
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898733+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan."
+            exit 0
+          fi
+          git commit -m "chore: update profile cards"
+          # autopush.yml also pushes to main, so rebase and retry on a race.
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
