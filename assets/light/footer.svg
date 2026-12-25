@@ -9,7 +9,7 @@
 </style>
 <rect width="900" height="110" rx="10" fill="#f8f2ea"/>
 <text x="24" y="36" font-size="14"><tspan class="a" font-weight="700">$</tspan><tspan class="t" font-weight="700"> git push origin main</tspan></text>
-<text x="24" y="64" class="m fade" font-size="12" style="animation-delay:.6s">Writing objects: 100% (2,147/2,147), done.  thanks for stopping by.</text>
+<text x="24" y="64" class="m fade" font-size="12" style="animation-delay:.6s">Writing objects: 100% (2,260/2,260), done.  thanks for stopping by.</text>
 <rect class="sq" x="24.0" y="80.0" width="12" height="12" fill="#d0161f" style="animation-delay:0.80s"/>
 <rect class="sq" x="40.0" y="80.0" width="12" height="12" fill="#d0161f" style="animation-delay:0.84s"/>
 <rect class="sq" x="56.0" y="80.0" width="12" height="12" fill="#d0161f" style="animation-delay:0.88s"/>
